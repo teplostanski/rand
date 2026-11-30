@@ -25,7 +25,7 @@
     "fastify": "5.12.8",
     "isbot": "^5.2.3",
     "nanoid": "^6.0.2",
-    "undevice": "1.2.0"
+    "undevice": "1.2.2"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.6",
