@@ -217,8 +217,8 @@ importers:
         specifier: ^6.0.2
         version: 6.0.2
       undevice:
-        specifier: 1.2.0
-        version: 1.2.0(fastify@5.12.8)
+        specifier: 1.2.2
+        version: 1.2.2(fastify@5.12.8)
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.6
@@ -941,8 +941,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  undevice@1.2.0:
-    resolution: {integrity: sha512-WLSp0+FYQL1BIHPgD3EBNuYwCGUuRI6eaKphF/q1/WAOwm3aB9QgFhcEC56c7uPN5aUmYur5U5Q/hxFdWt6BPQ==}
+  undevice@1.2.2:
+    resolution: {integrity: sha512-SUSiv7n6CPAIsLXXsqL72VuU0HIciqhf57uNtQ9oSNcmKyYd704k80jeLe3kO5PTmf5aLghXWK2VUwYXLEa0zw==}
     engines: {node: '>=22'}
     peerDependencies:
       express: ^4.18.0 || ^5.0.0
@@ -1547,7 +1547,7 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  undevice@1.2.0(fastify@5.12.8):
+  undevice@1.2.2(fastify@5.12.8):
     optionalDependencies:
       fastify: 5.12.8
 
