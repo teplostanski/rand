@@ -211,8 +211,8 @@ importers:
         specifier: 5.12.8
         version: 5.12.8
       isbot:
-        specifier: ^5.2.4
-        version: 5.2.4
+        specifier: ^5.2.5
+        version: 5.2.5
       nanoid:
         specifier: ^6.0.2
         version: 6.0.2
@@ -773,8 +773,8 @@ packages:
     resolution: {integrity: sha512-aq+t5NAc+cS6rZQQVWC2x98CPqGtKKTMDd4Gaodv0wShnItdKg/51djkGJ1hqH+Oy0ivDftCbSLCQob8zso01w==}
     engines: {node: '>= 10'}
 
-  isbot@5.2.4:
-    resolution: {integrity: sha512-qFPSy82nnxEUrHdKpIQPVpYwsGJqL/+VGWYVYP5c8XMOyRRPDVb1C5ZMwmKs3nB4Evsw/ux0WqHBkf2UUawC1A==}
+  isbot@5.2.5:
+    resolution: {integrity: sha512-gspMa/NLiRYqjwiqbvtnUdqNTkeERrELY3L8ZmVmpqiX0k28zyu9mrMYNNQACbhUhIVaD4kVlTmoCIb0/9FUFA==}
     engines: {node: '>=18'}
 
   joycon@3.1.1:
@@ -1376,7 +1376,7 @@ snapshots:
 
   ipaddr.js@2.5.0: {}
 
-  isbot@5.2.4: {}
+  isbot@5.2.5: {}
 
   joycon@3.1.1: {}
 
