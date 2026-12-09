@@ -20,7 +20,7 @@
   "dependencies": {
     "@fastify/accepts": "^5.0.7",
     "@fastify/cors": "^11.4.1",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/rate-limit": "^11.3.0",
     "@fastify/static": "^10.1.10",
     "fastify": "5.12.8",
     "isbot": "^5.2.5",
