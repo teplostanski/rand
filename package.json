@@ -23,7 +23,7 @@
     "@fastify/rate-limit": "^11.2.2",
     "@fastify/static": "^10.1.10",
     "fastify": "5.12.8",
-    "isbot": "^5.2.4",
+    "isbot": "^5.2.5",
     "nanoid": "^6.0.2",
     "undevice": "1.2.2"
   },
